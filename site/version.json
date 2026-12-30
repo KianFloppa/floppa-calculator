@@ -1,13 +1,15 @@
 {
   "version": "0.1.0",
-  "notes": "First version: exact fractions, standard, scientific and programmer mode, history and constants.",
+  "notes": "First version: exact results, standard, scientific and programmer mode, and a history of your calculations.",
   "date": "2026-12-30",
   "windows": {
     "file": "FloppaCalculator.exe",
-    "sha256": "34c59fff4dcbd856199e1c654a382774eb4ece8eba23a887ebe22b51de07fe24"
+    "sha256": "5605df2af5cd729fb852ee2e5c167d4f5aa4aebc0a029e10f100d0945fba5ff1",
+    "size": 7792640
   },
   "linux": {
     "file": "floppa-calculator-linux-x86_64",
-    "sha256": "003b61b375446b198e5a4b7067312e323469f7083637f21c5a2c86ba4b603d91"
+    "sha256": "e89ca9c92ff7f3b4794d6942c80a17f0ab08570cd539678986fc6543632777a4",
+    "size": 7196824
   }
 }
